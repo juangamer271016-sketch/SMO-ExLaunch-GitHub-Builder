@@ -23,8 +23,9 @@ jobs:
       - name: Clone exlaunch and switch-tools
         run: |
           rm -rf exlaunch switch-tools
-          git clone --depth 1 https://github.com
-          git clone --depth 1 https://github.com
+          GH="https://github.com"
+          git clone --depth 1 "${GH}/shadowninja108/exlaunch.git"
+          git clone --depth 1 "${GH}/switchbrew/switch-tools.git"
           cd switch-tools
           ./autogen.sh
           ./configure
